@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/model"
 )
 
 // Inner panel style for the data table inside the secret modal.

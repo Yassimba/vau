@@ -3,8 +3,8 @@ package app
 import (
 	"testing"
 
+	"github.com/Yassimba/vau/internal/model"
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/janosmiko/vau/internal/model"
 	"github.com/stretchr/testify/assert"
 )
 

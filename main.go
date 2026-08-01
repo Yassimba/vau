@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/Yassimba/vau/internal/app"
+	"github.com/Yassimba/vau/internal/config"
+	"github.com/Yassimba/vau/internal/ui"
+	"github.com/Yassimba/vau/internal/vault"
+	"github.com/Yassimba/vau/internal/version"
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/janosmiko/vau/internal/app"
-	"github.com/janosmiko/vau/internal/config"
-	"github.com/janosmiko/vau/internal/ui"
-	"github.com/janosmiko/vau/internal/vault"
-	"github.com/janosmiko/vau/internal/version"
 )
 
 const helpText = `vau - A yazi-inspired terminal UI for browsing and editing HashiCorp Vault KV secrets.

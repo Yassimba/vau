@@ -10,6 +10,10 @@ A yazi-inspired terminal UI for browsing and editing HashiCorp Vault KV secrets.
 
 > **Disclaimer**: This project is not affiliated with, endorsed by, or associated with HashiCorp in any way.
 
+This fork is based on [janosmiko/vau](https://github.com/janosmiko/vau). It
+keeps the original project's Yazi-inspired interface while developing
+permission-aware Vault discovery and work-context integration.
+
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/janosmiko?style=flat&logo=githubsponsors&label=Sponsors)](https://github.com/sponsors/janosmiko)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?style=flat&logo=buymeacoffee)](https://buymeacoffee.com/janosmiko)
 
@@ -18,40 +22,40 @@ A yazi-inspired terminal UI for browsing and editing HashiCorp Vault KV secrets.
 ### Homebrew (macOS / Linux)
 
 ```bash
-brew install janosmiko/tap/vau
+brew install Yassimba/tap/vau
 ```
 
 ### Go install
 
 ```bash
-go install github.com/janosmiko/vau@latest  # binary installs as "vau"
+go install github.com/Yassimba/vau@latest  # binary installs as "vau"
 ```
 
 ### Build from source
 
 ```bash
-git clone https://github.com/janosmiko/vau.git
+git clone https://github.com/Yassimba/vau.git
 cd vau
 go build -o vau .
 ```
 
 ### Debian / Ubuntu
 
-Download the `.deb` package from the [GitHub Releases](https://github.com/janosmiko/vau/releases) page and install it:
+Download the `.deb` package from the [GitHub Releases](https://github.com/Yassimba/vau/releases) page and install it:
 
 ```bash
 # Replace <version> and <arch> with the appropriate values (e.g., 0.1.0, amd64)
-curl -LO https://github.com/janosmiko/vau/releases/download/v<version>/vau_<version>_linux_<arch>.deb
+curl -LO https://github.com/Yassimba/vau/releases/download/v<version>/vau_<version>_linux_<arch>.deb
 sudo dpkg -i vau_<version>_linux_<arch>.deb
 ```
 
 ### RHEL / Fedora
 
-Download the `.rpm` package from the [GitHub Releases](https://github.com/janosmiko/vau/releases) page and install it:
+Download the `.rpm` package from the [GitHub Releases](https://github.com/Yassimba/vau/releases) page and install it:
 
 ```bash
 # Replace <version> and <arch> with the appropriate values (e.g., 0.1.0, amd64)
-curl -LO https://github.com/janosmiko/vau/releases/download/v<version>/vau_<version>_linux_<arch>.rpm
+curl -LO https://github.com/Yassimba/vau/releases/download/v<version>/vau_<version>_linux_<arch>.rpm
 sudo rpm -i vau_<version>_linux_<arch>.rpm
 ```
 
@@ -61,7 +65,7 @@ sudo rpm -i vau_<version>_linux_<arch>.rpm
 docker run --rm -it \
   -e VAULT_ADDR=http://host.docker.internal:8200 \
   -e VAULT_TOKEN=your-token \
-  janosmiko/vau
+  ghcr.io/yassimba/vau
 ```
 
 To use a config file with Docker:
@@ -71,12 +75,12 @@ docker run --rm -it \
   -e VAULT_ADDR=http://host.docker.internal:8200 \
   -e VAULT_TOKEN=your-token \
   -v ~/.config/vau:/root/.config/vau:ro \
-  janosmiko/vau
+  ghcr.io/yassimba/vau
 ```
 
 ### Download binary
 
-Pre-built binaries for Linux and macOS (amd64/arm64) are available on the [GitHub Releases](https://github.com/janosmiko/vau/releases) page.
+Pre-built binaries for Linux and macOS (amd64/arm64) are available on the [GitHub Releases](https://github.com/Yassimba/vau/releases) page.
 
 ## Quick Start
 
@@ -529,7 +533,7 @@ Contributions are welcome! Here's how to get started:
 2. **Clone and build**:
 
    ```bash
-   git clone https://github.com/janosmiko/vau.git
+   git clone https://github.com/Yassimba/vau.git
    cd vau
 
    # Set up git hooks and install dependencies
@@ -566,7 +570,7 @@ Contributions are welcome! Here's how to get started:
 
 ## Support
 
-If you find vau useful, consider supporting its development:
+If you find vau useful, consider supporting the original project's development:
 
 - [GitHub Sponsors](https://github.com/sponsors/janosmiko)
 - [Buy Me a Coffee](https://buymeacoffee.com/janosmiko)

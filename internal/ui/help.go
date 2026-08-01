@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/bubbles/textinput"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/model"
 )
 
 type helpBinding struct {

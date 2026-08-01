@@ -5,8 +5,8 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/model"
 )
 
 // RenderAuthMethodList renders a three-column view matching the explorer layout.

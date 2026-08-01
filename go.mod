@@ -1,4 +1,4 @@
-module github.com/janosmiko/vau
+module github.com/Yassimba/vau
 
 go 1.26.2
 

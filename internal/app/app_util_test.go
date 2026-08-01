@@ -3,11 +3,11 @@ package app
 import (
 	"testing"
 
+	"github.com/Yassimba/vau/internal/config"
+	"github.com/Yassimba/vau/internal/model"
+	"github.com/Yassimba/vau/internal/ui"
 	"github.com/charmbracelet/bubbles/textinput"
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/janosmiko/vau/internal/config"
-	"github.com/janosmiko/vau/internal/model"
-	"github.com/janosmiko/vau/internal/ui"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

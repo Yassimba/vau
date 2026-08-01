@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/janosmiko/vau/internal/model"
+	"github.com/Yassimba/vau/internal/model"
 
 	vaultapi "github.com/hashicorp/vault/api"
 )

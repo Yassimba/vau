@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/janosmiko/vau/internal/model"
+	"github.com/Yassimba/vau/internal/model"
 )
 
 // ListTokenAccessors returns all token accessor IDs as entries.

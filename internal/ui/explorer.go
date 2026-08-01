@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/model"
 )
 
 // RenderTabBar renders the tab bar showing tab labels with the active tab highlighted.

@@ -7,10 +7,10 @@ import (
 	"os/exec"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
+	"github.com/Yassimba/vau/internal/ui"
+	"github.com/Yassimba/vau/internal/vault"
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/janosmiko/vau/internal/model"
-	"github.com/janosmiko/vau/internal/ui"
-	"github.com/janosmiko/vau/internal/vault"
 )
 
 // --- Workspace message types ---

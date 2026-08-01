@@ -3,7 +3,7 @@ package ui
 import (
 	"sort"
 
-	"github.com/janosmiko/vau/internal/config"
+	"github.com/Yassimba/vau/internal/config"
 )
 
 // builtinThemes maps theme name (lowercase, kebab-case) to a full ThemeConfig.

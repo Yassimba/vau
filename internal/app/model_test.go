@@ -5,11 +5,11 @@ import (
 	"testing"
 	"unsafe"
 
+	"github.com/Yassimba/vau/internal/config"
+	"github.com/Yassimba/vau/internal/model"
+	"github.com/Yassimba/vau/internal/ui"
+	"github.com/Yassimba/vau/internal/vault"
 	"github.com/charmbracelet/bubbles/textinput"
-	"github.com/janosmiko/vau/internal/config"
-	"github.com/janosmiko/vau/internal/model"
-	"github.com/janosmiko/vau/internal/ui"
-	"github.com/janosmiko/vau/internal/vault"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

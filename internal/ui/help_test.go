@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/bubbles/textinput"
-	"github.com/janosmiko/vau/internal/model"
 	"github.com/stretchr/testify/assert"
 )
 

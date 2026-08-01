@@ -1,9 +1,9 @@
 // Package version holds build-time version information for vau.
 // These variables are intended to be set via -ldflags at build time, e.g.:
 //
-//	go build -ldflags "-X github.com/janosmiko/vau/internal/version.Version=v1.0.0 \
-//	  -X github.com/janosmiko/vau/internal/version.GitCommit=$(git rev-parse --short HEAD) \
-//	  -X github.com/janosmiko/vau/internal/version.BuildDate=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+//	go build -ldflags "-X github.com/Yassimba/vau/internal/version.Version=v1.0.0 \
+//	  -X github.com/Yassimba/vau/internal/version.GitCommit=$(git rev-parse --short HEAD) \
+//	  -X github.com/Yassimba/vau/internal/version.BuildDate=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 package version
 
 import "fmt"

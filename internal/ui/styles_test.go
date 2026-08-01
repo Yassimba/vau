@@ -3,7 +3,7 @@ package ui
 import (
 	"testing"
 
-	"github.com/janosmiko/vau/internal/config"
+	"github.com/Yassimba/vau/internal/config"
 	"github.com/stretchr/testify/assert"
 )
 

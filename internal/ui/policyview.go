@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/model"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/model"
 )
 
 // RenderPolicyList renders a three-column policy browser matching the explorer layout.

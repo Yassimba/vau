@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/janosmiko/vau/internal/model"
+	"github.com/Yassimba/vau/internal/model"
 )
 
 // authMethodTypes caches the mapping from mount path to auth method type.

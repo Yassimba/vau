@@ -17,9 +17,9 @@ builds:
       - arm64
     ldflags:
       - -s -w
-      - -X github.com/janosmiko/vau/internal/version.Version={{.Version}}
-      - -X github.com/janosmiko/vau/internal/version.GitCommit={{.ShortCommit}}
-      - -X github.com/janosmiko/vau/internal/version.BuildDate={{.Date}}
+      - -X github.com/Yassimba/vau/internal/version.Version={{.Version}}
+      - -X github.com/Yassimba/vau/internal/version.GitCommit={{.ShortCommit}}
+      - -X github.com/Yassimba/vau/internal/version.BuildDate={{.Date}}
 
 archives:
   - id: default
@@ -37,57 +37,40 @@ archives:
 nfpms:
   - id: vau
     package_name: vau
-    vendor: janosmiko
-    homepage: "https://github.com/janosmiko/vau"
-    maintainer: "janosmiko <janosmiko@users.noreply.github.com>"
+    vendor: Yassimba
+    homepage: "https://github.com/Yassimba/vau"
+    maintainer: "Yassimba <Yassimba@users.noreply.github.com>"
     description: "A yazi-inspired terminal UI for browsing and editing HashiCorp Vault KV secrets"
     license: MIT
     formats:
       - deb
       - rpm
 
-dockers:
-  - image_templates:
-      - "janosmiko/vau:{{ .Tag }}-amd64"
-      - "janosmiko/vau:latest-amd64"
-    use: buildx
+dockers_v2:
+  - id: vau-container
+    ids:
+      - vau
+    images:
+      - "ghcr.io/yassimba/vau"
+    tags:
+      - "{{ .Tag }}"
+      - latest
     dockerfile: Dockerfile.goreleaser
-    build_flag_templates:
-      - "--platform=linux/amd64"
-    goarch: amd64
-  - image_templates:
-      - "janosmiko/vau:{{ .Tag }}-arm64"
-      - "janosmiko/vau:latest-arm64"
-    use: buildx
-    dockerfile: Dockerfile.goreleaser
-    build_flag_templates:
-      - "--platform=linux/arm64"
-    goarch: arm64
+    platforms:
+      - linux/amd64
+      - linux/arm64
 
-docker_manifests:
-  - name_template: "janosmiko/vau:{{ .Tag }}"
-    image_templates:
-      - "janosmiko/vau:{{ .Tag }}-amd64"
-      - "janosmiko/vau:{{ .Tag }}-arm64"
-  - name_template: "janosmiko/vau:latest"
-    image_templates:
-      - "janosmiko/vau:latest-amd64"
-      - "janosmiko/vau:latest-arm64"
-
-brews:
+homebrew_casks:
   - repository:
-      owner: janosmiko
+      owner: Yassimba
       name: homebrew-tap
-      token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
-    directory: Formula
+    skip_upload: true
+    directory: Casks
     name: vau
-    homepage: "https://github.com/janosmiko/vau"
-    description: "A terminal UI for browsing HashiCorp Vault"
-    license: "MIT"
-    install: |
-      bin.install "vau"
-    test: |
-      system "#{bin}/vau", "--version"
+    binaries:
+      - vau
+    homepage: "https://github.com/Yassimba/vau"
+    description: "Terminal UI for browsing HashiCorp Vault"
 
 changelog:
   sort: asc
@@ -103,5 +86,5 @@ checksum:
 
 release:
   github:
-    owner: janosmiko
+    owner: Yassimba
     name: vau

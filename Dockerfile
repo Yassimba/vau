@@ -15,9 +15,9 @@ ARG BUILD_DATE=unknown
 
 RUN CGO_ENABLED=0 go build -ldflags "\
     -s -w \
-    -X github.com/janosmiko/vau/internal/version.Version=${VERSION} \
-    -X github.com/janosmiko/vau/internal/version.GitCommit=${GIT_COMMIT} \
-    -X github.com/janosmiko/vau/internal/version.BuildDate=${BUILD_DATE}" \
+    -X github.com/Yassimba/vau/internal/version.Version=${VERSION} \
+    -X github.com/Yassimba/vau/internal/version.GitCommit=${GIT_COMMIT} \
+    -X github.com/Yassimba/vau/internal/version.BuildDate=${BUILD_DATE}" \
     -o /vau .
 
 # Runtime stage

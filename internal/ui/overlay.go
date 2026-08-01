@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/Yassimba/vau/internal/config"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/janosmiko/vau/internal/config"
 )
 
 var (
